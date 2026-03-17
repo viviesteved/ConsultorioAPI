@@ -76,5 +76,7 @@ namespace ConsultorioApi.Controllers
 
             return NoContent();
         }
+
+
     }
 }

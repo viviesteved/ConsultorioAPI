@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using ConsultorioAPI.Services;
+using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
 
 namespace ConsultorioAPI.Models
@@ -12,9 +13,10 @@ namespace ConsultorioAPI.Models
         public string Nome { get; set; }
         [Required]
         [EmailAddress]
-        public string Email { get; set; }
+        public string  Email { get; set; }
         [Required]
-        [StringLength(11, MinimumLength = 11, ErrorMessage = "O CPF deve conter exatamente 11 caracteres.")]
+        [ValidadorCpfService]
+       
         public string Cpf { get; set; }
     }
 }
